@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+/* style.css */
+
+/* Minimal CSS for active states (JS toggles) */
+* {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+  border: none;
+  text-decoration: none;
+  text-transform: capitalize;
+  transition: all .2s linear;
+}
+
+html {
+  font-size: 62.5%;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+  scroll-padding-top: 7rem;
+}
+
+@media (max-width: 991px) {
+  html { font-size: 55%; }
+}
+
+@media (max-width: 450px) {
+  html { font-size: 50%; }
+}
+
+/* Active states for modals */
+.navbar.active { right: 2rem !important; }
+.search-form.active { right: 2rem !important; }
+.shopping-cart.active { right: 2rem !important; }
+.login-form.active { right: 2rem !important; }
+
+/* Heading span clip-path */
+.heading span {
+  clip-path: polygon(100% 0, 93% 50%, 100% 99%, 0% 100%, 7% 50%, 0% 0%);
+}
+
+/* Footer links hover effect */
+.footer .links:hover i {
+  padding-right: 2rem;
+}
+
+/* Green hover shadow effect for boxes (excluding footer) */
+section:not(.footer) .box:hover {
+  box-shadow: 0 0 15px 3px rgba(22, 163, 74, 0.3) !important;
+}
+
+/* Border radius 5% for all boxes and buttons */
+.box, .btn,
+input[type="email"], input[type="password"], input[type="submit"],
+.search-form, .shopping-cart, .login-form,
+.navbar, .icons > div, .share a {
+  border-radius: 5% !important;
+}

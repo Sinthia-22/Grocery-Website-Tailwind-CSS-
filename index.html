@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html>
+<head>
+     <title>Groco</title> 
+
+     <link rel="icon" type="image/icon" href="/image/favicon.PNG">
+
+
+     <!-- Code for font awesome cdn -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+     <!-- Code for font awesome cdn -->
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+    
+  
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="./output.css" rel="stylesheet">
+
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css"/>
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body class="bg-gray-100 font-poppins text-gray-900">
+   <!-- Code for Header section  -->
+ <header class="header fixed top-0 left-0 right-0 z-[1000] flex items-center justify-between px-4 md:px-[9%] py-6 md:py-8 bg-white shadow">
+   <a href="#" class="logo text-[2.7rem] font-bold"><i class="fa fa-shopping-basket text-brand" aria-hidden="true"></i> Groco</a> 
+  <nav class="navbar absolute md:static top-[110%] right-[-110%] md:right-auto w-[18rem] md:w-auto bg-white shadow md:shadow-none transition-all duration-300" style="border-radius: 5%;">
+        <a href="#home" class="block text-[2rem] text-dark-gray my-8 mx-10 md:mx-4 md:my-0 hover:text-brand md:inline">Home</a>
+        <a href="#features" class="block text-[2rem] text-dark-gray my-8 mx-10 md:mx-4 md:my-0 hover:text-brand md:inline">Features</a>
+        <a href="#products" class="block text-[2rem] text-dark-gray my-8 mx-10 md:mx-4 md:my-0 hover:text-brand md:inline">Products</a>
+        <a href="#categories" class="block text-[2rem] text-dark-gray my-8 mx-10 md:mx-4 md:my-0 hover:text-brand md:inline">Categories</a>
+        <a href="#review" class="block text-[2rem] text-dark-gray my-8 mx-10 md:mx-4 md:my-0 hover:text-brand md:inline">Review</a>
+        <a href="#blogs" class="block text-[2rem] text-dark-gray my-8 mx-10 md:mx-4 md:my-0 hover:text-brand md:inline">Blogs</a>
+
+    </nav>
+  <div class="icons flex items-center">
+      <div class="fa fa-bars inline-block md:hidden h-12 w-12 leading-[3rem] bg-gray-200 text-[2rem] text-dark-gray mr-4 md:mr-8 text-center cursor-pointer transition" id="menu-btn" style="border-radius: 5%;"></div>
+      <div class="fa fa-search h-12 w-12 leading-[3rem] bg-gray-200 text-[2rem] text-dark-gray mr-8 text-center cursor-pointer hover:bg-brand hover:text-white transition" id="search-btn" style="border-radius: 5%;"></div>
+       <div class="fa fa-shopping-cart h-12 w-12 leading-[3rem] bg-gray-200 text-[2rem] text-dark-gray mr-8 text-center cursor-pointer hover:bg-brand hover:text-white transition" id="cart-btn" style="border-radius: 5%;"></div>
+       <div class="fa fa-user h-12 w-12 leading-[3rem] bg-gray-200 text-[2rem] text-dark-gray mr-8 text-center cursor-pointer hover:bg-brand hover:text-white transition" id="login-btn" style="border-radius: 5%;"></div>
+    </div>
+
+  <form class="search-form absolute top-[110%] right-[-110%] md:w-[50rem] w-[90%] h-16 bg-white flex items-center shadow overflow-hidden transition-all duration-300" style="border-radius: 5%;">
+     <input class="h-full w-full px-6 text-[1.5rem] text-dark-gray bg-transparent" type="search" id="search-box" placeholder="Search here...">
+     <label for="search-box" class="fa fa-search pr-6 text-[1.8rem] text-dark-gray cursor-pointer hover:text-brand"></label>
+    </form>
+  
+  <div class="shopping-cart absolute top-[110%] right-[-110%] w-[90%] md:w-[28rem] bg-white p-4 shadow transition-all duration-300" style="border-radius: 5%;">
+      <div class="cart-items"></div>
+      <div class="total text-[2.2rem] py-4 text-center text-dark-gray">Total : 0৳</div>
+      <a href="#" class="btn block text-center my-3 border border-dark-gray mt-4 px-6 py-3 text-[1.6rem] text-dark-gray hover:bg-brand hover:text-white transition" style="border-radius: 5%;">Checkout</a>
+    </div>
+
+  <form action="#" class="login-form absolute top-[110%] right-[-110%] w-[90%] md:w-[30rem] bg-white p-8 text-center shadow transition-all duration-300" style="border-radius: 5%;">
+   <h3 class="text-[2rem] uppercase text-dark-gray">Login Now</h3>
+   <input type="email" placeholder="Your Email" class="box w-full my-3 bg-gray-200 p-4 text-[1.4rem] text-dark-gray" style="border-radius: 5%;">
+   <input type="password" placeholder="Your Password" class="box w-full my-3 bg-gray-200 p-4 text-[1.4rem] text-dark-gray" style="border-radius: 5%;">
+
+    <p class="text-[1.2rem] py-2 text-light-gray">Forgot Your Password?<a href="#" class="text-brand underline">Click Here</a> </p>
+    <p class="text-[1.2rem] py-2 text-light-gray">Don't Have An Account?<a href="#" class="text-brand underline">Create Now</a> </p>
+
+
+   <input type="submit" value="Login Now" class="btn inline-block border border-dark-gray mt-4 px-6 py-3 text-[1.6rem] text-dark-gray hover:bg-brand hover:text-white transition" style="border-radius: 5%;">
+  </form>
+     
+
+  </header>
+  <!-- Code for Header section  -->
+
+ <!-- Banner Section  -->
+ <section class="home flex justify-center bg-[url('image/banner-img.jpg')] bg-center bg-cover pt-32 md:pt-72 pb-20 md:pb-40 px-4" id="home">
+   <div class="content text-center max-w-[60rem] animate-fadeInUp">
+     <h3 class="text-3xl md:text-5xl text-dark-gray">
+       Fresh And <span class="text-brand">Organic</span> Products For You
+     </h3>
+     <p class="text-base md:text-[1.2rem] text-light-gray leading-8 py-2">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Sint animi saepe temporibus consequuntur sequi beatae, explicabo non, maxime repellat unde natus sed vero recusandae quas!</p>
+     <a href="#" class="btn inline-block border border-dark-gray mt-4 px-6 py-3 text-[1.6rem] text-dark-gray hover:bg-brand hover:text-white transition" style="border-radius: 5%;">Shop Now</a>
+   </div>
+ </section>
+   <!-- Banner Section  -->
+
+   <!-- Our features section  -->
+   <section class="features px-4 py-8 md:py-12" id="features">
+   <h1 class="heading text-center py-8 text-[2.5rem] md:text-[3rem] text-dark-gray"><span class="bg-brand text-white inline-block px-12 py-2">Features</span></h1>
+
+   <div class="box-container grid gap-6 p-6 md:p-10 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
+     <div class="box p-8 bg-white text-center shadow outline outline-1 -outline-offset-4 transition-all duration-300 hover:-translate-y-1 animate-fadeInUp">
+        <img src="image/feature-img-1.png" class="h-48 my-4 mx-auto">
+       <h3 class="text-[2.5rem] leading-[1.8] text-dark-gray">Fresh & Organic</h3>
+       <p class="text-[1.5rem] leading-[1.8] text-light-gray py-4">Organic foods include fresh produce, meats, and dairy products as well as 
+         processed foods such as crackers, drinks, and frozen meals</p>
+         <a href="#" class="btn inline-block border border-dark-gray mt-4 px-6 py-3 text-[1.6rem] text-dark-gray hover:bg-brand hover:text-white transition-transform duration-200 hover:-translate-y-0.5" style="border-radius: 5%;">Read More</a>
+      </div>
+
+     <div class="box p-8 bg-white text-center shadow outline outline-1 -outline-offset-4 transition-all duration-300 hover:-translate-y-1 animate-fadeInUp">
+        <img src="image/feature-img-2.png" class="h-48 my-4 mx-auto">
+       <h3 class="text-[2.5rem] leading-[1.8] text-dark-gray">Free Delivery</h3>
+       <p class="text-[1.5rem] leading-[1.8] text-light-gray py-4">Just for you: FREE Shipping on your order!...</p>
+         <a href="#" class="btn inline-block border border-dark-gray mt-4 px-6 py-3 text-[1.6rem] text-dark-gray hover:bg-brand hover:text-white transition-transform duration-200 hover:-translate-y-0.5" style="border-radius: 5%;">Read More</a>
+      </div>
+
+     <div class="box p-8 bg-white text-center shadow outline outline-1 -outline-offset-4 transition-all duration-300 hover:-translate-y-1 animate-fadeInUp">
+        <img src="image/feature-img-3.png" class="h-48 my-4 mx-auto">
+       <h3 class="text-[2.5rem] leading-[1.8] text-dark-gray">Easy Payments</h3>
+       <p class="text-[1.5rem] leading-[1.8] text-light-gray py-4">Giving you the secure & convenient way to make payments...</p>
+         <a href="#" class="btn inline-block border border-dark-gray mt-4 px-6 py-3 text-[1.6rem] text-dark-gray hover:bg-brand hover:text-white transition-transform duration-200 hover:-translate-y-0.5" style="border-radius: 5%;">Read More</a>
+      </div>
+    </div>
+   </section>
+   <!-- Our features section  -->
+ 
+  <!-- Our products section  -->
+  <section class="products px-4 py-8 md:py-12" id="products">
+  <h1 class="heading text-center py-8 text-[2.5rem] md:text-[3rem] text-dark-gray"><span class="bg-brand text-white inline-block px-12 py-2">Products</span></h1>
+
+  <!-- Sliding row (all products) -->
+  <div class="swiper product-slider w-full p-6 md:p-10">
+    <div class="swiper-wrapper" id="product-swiper-wrapper"></div>
+  </div>
+  <div class="w-full flex justify-center">
+    <button id="see-more-products" class="btn inline-block border border-dark-gray mt-0 mb-4 px-6 py-3 text-[1.6rem] text-dark-gray hover:bg-brand hover:text-white transition" style="border-radius: 5%;">See more</button>
+  </div>
+
+  <!-- Full grid (hidden initially) -->
+  <div id="all-products-grid" class="box-container grid gap-6 p-6 md:p-10 grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 hidden">
+      <div class="box bg-white text-center shadow outline outline-1 -outline-offset-4 p-8 transition-all duration-300 hover:-translate-y-1" data-product-card>
+           <img class="w-60 mx-auto my-4" src="image/product-1.png">
+           <h3 class="text-[2rem] text-dark-gray leading-[1.8]">Fresh Orange</h3>
+           <p class="text-[1.6rem] text-light-gray py-2">350৳</p>
+           <div class="stars text-brand py-2 text-[1.6rem]"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+           <a href="#" class="btn inline-block border border-dark-gray mt-2 px-6 py-3 text-[1.6rem] text-dark-gray hover:bg-brand hover:text-white transition" style="border-radius: 5%;">Add To Cart</a>
+         </div>
+      <div class="box bg-white text-center shadow outline outline-1 -outline-offset-4 p-8 transition-all duration-300 hover:-translate-y-1" data-product-card>
+           <img class="w-60 mx-auto my-4" src="image/product-2.png">
+           <h3 class="text-[2rem] text-dark-gray leading-[1.8]">Onion</h3>
+           <p class="text-[1.6rem] text-light-gray py-2">150৳</p>
+           <div class="stars text-brand py-2 text-[1.6rem]"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+           <a href="#" class="btn inline-block border border-dark-gray mt-2 px-6 py-3 text-[1.6rem] text-dark-gray hover:bg-brand hover:text-white transition" style="border-radius: 5%;">Add To Cart</a>
+         </div>
+      <div class="box bg-white text-center shadow outline outline-1 -outline-offset-4 p-8 transition-all duration-300 hover:-translate-y-1" data-product-card>
+           <img class="w-60 mx-auto my-4" src="image/product-3.png">
+           <h3 class="text-[2rem] text-dark-gray leading-[1.8]">Fresh Meat</h3>
+           <p class="text-[1.6rem] text-light-gray py-2">1000৳</p>
+           <div class="stars text-brand py-2 text-[1.6rem]"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-half"></i></div>
+           <a href="#" class="btn inline-block border border-dark-gray mt-2 px-6 py-3 text-[1.6rem] text-dark-gray hover:bg-brand hover:text-white transition" style="border-radius: 5%;">Add To Cart</a>
+         </div>
+      <div class="box bg-white text-center shadow outline outline-1 -outline-offset-4 p-8 transition-all duration-300 hover:-translate-y-1" data-product-card>
+           <img class="w-60 mx-auto my-4" src="image/product-4.png">
+           <h3 class="text-[2rem] text-dark-gray leading-[1.8]">Fresh Cabbage</h3>
+           <p class="text-[1.6rem] text-light-gray py-2">120৳</p>
+           <div class="stars text-brand py-2 text-[1.6rem]"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+           <a href="#" class="btn inline-block border border-dark-gray mt-2 px-6 py-3 text-[1.6rem] text-dark-gray hover:bg-brand hover:text-white transition" style="border-radius: 5%;">Add To Cart</a>
+         </div>
+      <div class="box bg-white text-center shadow outline outline-1 -outline-offset-4 p-8 transition-all duration-300 hover:-translate-y-1" data-product-card>
+           <img class="w-60 mx-auto my-4" src="image/product-5.png">
+           <h3 class="text-[2rem] text-dark-gray leading-[1.8]">Potato</h3>
+           <p class="text-[1.6rem] text-light-gray py-2">100৳</p>
+           <div class="stars text-brand py-2 text-[1.6rem]"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-half"></i></div>
+           <a href="#" class="btn inline-block border border-dark-gray mt-2 px-6 py-3 text-[1.6rem] text-dark-gray hover:bg-brand hover:text-white transition" style="border-radius: 5%;">Add To Cart</a>
+         </div>
+      <div class="box bg-white text-center shadow outline outline-1 -outline-offset-4 p-8 transition-all duration-300 hover:-translate-y-1" data-product-card>
+           <img class="w-60 mx-auto my-4" src="image/product-6.png">
+           <h3 class="text-[2rem] text-dark-gray leading-[1.8]">Avocado</h3>
+           <p class="text-[1.6rem] text-light-gray py-2">500৳</p>
+           <div class="stars text-brand py-2 text-[1.6rem]"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-half"></i></div>
+           <a href="#" class="btn inline-block border border-dark-gray mt-2 px-6 py-3 text-[1.6rem] text-dark-gray hover:bg-brand hover:text-white transition" style="border-radius: 5%;">Add To Cart</a>
+         </div>
+      <div class="box bg-white text-center shadow outline outline-1 -outline-offset-4 p-8 transition-all duration-300 hover:-translate-y-1" data-product-card>
+           <img class="w-60 mx-auto my-4" src="image/product-7.png">
+           <h3 class="text-[2rem] text-dark-gray leading-[1.8]">Carrot</h3>
+           <p class="text-[1.6rem] text-light-gray py-2">180৳</p>
+           <div class="stars text-brand py-2 text-[1.6rem]"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-half"></i></div>
+           <a href="#" class="btn inline-block border border-dark-gray mt-2 px-6 py-3 text-[1.6rem] text-dark-gray hover:bg-brand hover:text-white transition" style="border-radius: 5%;">Add To Cart</a>
+         </div>
+      <div class="box bg-white text-center shadow outline outline-1 -outline-offset-4 p-8 transition-all duration-300 hover:-translate-y-1" data-product-card>
+           <img class="w-60 mx-auto my-4" src="image/product-8.png">
+           <h3 class="text-[2rem] text-dark-gray leading-[1.8]">Lemon</h3>
+           <p class="text-[1.6rem] text-light-gray py-2">160৳</p>
+           <div class="stars text-brand py-2 text-[1.6rem]"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+           <a href="#" class="btn inline-block border border-dark-gray mt-2 px-6 py-3 text-[1.6rem] text-dark-gray hover:bg-brand hover:text-white transition" style="border-radius: 5%;">Add To Cart</a>
+         </div>
+      <div class="box bg-white text-center shadow outline outline-1 -outline-offset-4 p-8 transition-all duration-300 hover:-translate-y-1" data-product-card>
+           <img class="w-60 mx-auto my-4" src="image/product-9.jpg">
+           <h3 class="text-[2rem] text-dark-gray leading-[1.8]">Bitter Gourd</h3>
+           <p class="text-[1.6rem] text-light-gray py-2">380৳</p>
+           <div class="stars text-brand py-2 text-[1.6rem]"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-half"></i></div>
+           <a href="#" class="btn inline-block border border-dark-gray mt-2 px-6 py-3 text-[1.6rem] text-dark-gray hover:bg-brand hover:text-white transition" style="border-radius: 5%;">Add To Cart</a>
+         </div>
+      <div class="box bg-white text-center shadow outline outline-1 -outline-offset-4 p-8 transition-all duration-300 hover:-translate-y-1" data-product-card>
+           <img class="w-60 mx-auto my-4" src="image/product-10.jpg">
+           <h3 class="text-[2rem] text-dark-gray leading-[1.8]">Raw Papaya</h3>
+           <p class="text-[1.6rem] text-light-gray py-2">320৳</p>
+           <div class="stars text-brand py-2 text-[1.6rem]"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+           <a href="#" class="btn inline-block border border-dark-gray mt-2 px-6 py-3 text-[1.6rem] text-dark-gray hover:bg-brand hover:text-white transition" style="border-radius: 5%;">Add To Cart</a>
+         </div>
+      
+      <div class="box bg-white text-center shadow outline outline-1 -outline-offset-4 p-8 transition-all duration-300 hover:-translate-y-1" data-product-card>
+           <img class="w-60 mx-auto my-4" src="image/product-12.jpeg">
+           <h3 class="text-[2rem] text-dark-gray leading-[1.8]">Okra</h3>
+           <p class="text-[1.6rem] text-light-gray py-2">420৳</p>
+           <div class="stars text-brand py-2 text-[1.6rem]"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+           <a href="#" class="btn inline-block border border-dark-gray mt-2 px-6 py-3 text-[1.6rem] text-dark-gray hover:bg-brand hover:text-white transition" style="border-radius: 5%;">Add To Cart</a>
+         </div>
+      <div class="box bg-white text-center shadow outline outline-1 -outline-offset-4 p-8 transition-all duration-300 hover:-translate-y-1" data-product-card>
+           <img class="w-60 mx-auto my-4" src="image/product-13.jpg">
+           <h3 class="text-[2rem] text-dark-gray leading-[1.8]">Pomegranate</h3>
+           <p class="text-[1.6rem] text-light-gray py-2">450৳</p>
+           <div class="stars text-brand py-2 text-[1.6rem]"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+           <a href="#" class="btn inline-block border border-dark-gray mt-2 px-6 py-3 text-[1.6rem] text-dark-gray hover:bg-brand hover:text-white transition" style="border-radius: 5%;">Add To Cart</a>
+         </div>
+      <div class="box bg-white text-center shadow outline outline-1 -outline-offset-4 p-8 transition-all duration-300 hover:-translate-y-1" data-product-card>
+           <img class="w-60 mx-auto my-4" src="image/product-14.jpeg">
+           <h3 class="text-[2rem] text-dark-gray leading-[1.8]">Date</h3>
+           <p class="text-[1.6rem] text-light-gray py-2">850৳</p>
+           <div class="stars text-brand py-2 text-[1.6rem]"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-half"></i></div>
+           <a href="#" class="btn inline-block border border-dark-gray mt-2 px-6 py-3 text-[1.6rem] text-dark-gray hover:bg-brand hover:text-white transition" style="border-radius: 5%;">Add To Cart</a>
+         </div>
+      <div class="box bg-white text-center shadow outline outline-1 -outline-offset-4 p-8 transition-all duration-300 hover:-translate-y-1" data-product-card>
+           <img class="w-60 mx-auto my-4" src="image/product-15.jpg">
+           <h3 class="text-[2rem] text-dark-gray leading-[1.8]">Jamun Fruit</h3>
+           <p class="text-[1.6rem] text-light-gray py-2">400৳</p>
+           <div class="stars text-brand py-2 text-[1.6rem]"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-half"></i></div>
+           <a href="#" class="btn inline-block border border-dark-gray mt-2 px-6 py-3 text-[1.6rem] text-dark-gray hover:bg-brand hover:text-white transition" style="border-radius: 5%;">Add To Cart</a>
+         </div>
+      <div class="box bg-white text-center shadow outline outline-1 -outline-offset-4 p-8 transition-all duration-300 hover:-translate-y-1" data-product-card>
+           <img class="w-60 mx-auto my-4" src="image/product-16.jpg">
+           <h3 class="text-[2rem] text-dark-gray leading-[1.8]">Water Apple</h3>
+           <p class="text-[1.6rem] text-light-gray py-2">130৳</p>
+           <div class="stars text-brand py-2 text-[1.6rem]"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+           <a href="#" class="btn inline-block border border-dark-gray mt-2 px-6 py-3 text-[1.6rem] text-dark-gray hover:bg-brand hover:text-white transition" style="border-radius: 5%;">Add To Cart</a>
+         </div>
+       <div class="box bg-white text-center shadow outline outline-1 -outline-offset-4 p-8 transition-all duration-300 hover:-translate-y-1">
+           <img class="w-60 mx-auto my-4" src="image/product-17.jpg">
+           <h3 class="text-[2rem] text-dark-gray leading-[1.8]">Ripe Mango</h3>
+           <p class="text-[1.6rem] text-light-gray py-2">200৳</p>
+           <div class="stars text-brand py-2 text-[1.6rem]"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-half"></i></div>
+           <a href="#" class="btn inline-block border border-dark-gray mt-2 px-6 py-3 text-[1.6rem] text-dark-gray hover:bg-brand hover:text-white transition" style="border-radius: 5%;">Add To Cart</a>
+         </div>
+       <div class="box bg-white text-center shadow outline outline-1 -outline-offset-4 p-8 transition-all duration-300 hover:-translate-y-1">
+           <img class="w-60 mx-auto my-4" src="image/product-18.jpg">
+           <h3 class="text-[2rem] text-dark-gray leading-[1.8]">Long Bean</h3>
+           <p class="text-[1.6rem] text-light-gray py-2">200৳</p>
+           <div class="stars text-brand py-2 text-[1.6rem]"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-half"></i></div>
+           <a href="#" class="btn inline-block border border-dark-gray mt-2 px-6 py-3 text-[1.6rem] text-dark-gray hover:bg-brand hover:text-white transition" style="border-radius: 5%;">Add To Cart</a>
+         </div>
+       <div class="box bg-white text-center shadow outline outline-1 -outline-offset-4 p-8 transition-all duration-300 hover:-translate-y-1">
+           <img class="w-60 mx-auto my-4" src="image/product-19.png">
+           <h3 class="text-[2rem] text-dark-gray leading-[1.8]">Cauliflower</h3>
+           <p class="text-[1.6rem] text-light-gray py-2">150৳</p>
+           <div class="stars text-brand py-2 text-[1.6rem]"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-half"></i></div>
+           <a href="#" class="btn inline-block border border-dark-gray mt-2 px-6 py-3 text-[1.6rem] text-dark-gray hover:bg-brand hover:text-white transition" style="border-radius: 5%;">Add To Cart</a>
+         </div>
+       <div class="box bg-white text-center shadow outline outline-1 -outline-offset-4 p-8 transition-all duration-300 hover:-translate-y-1">
+           <img class="w-60 mx-auto my-4" src="image/product-20.png">
+           <h3 class="text-[2rem] text-dark-gray leading-[1.8]">Cucumber</h3>
+           <p class="text-[1.6rem] text-light-gray py-2">100৳</p>
+           <div class="stars text-brand py-2 text-[1.6rem]"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+           <a href="#" class="btn inline-block border border-dark-gray mt-2 px-6 py-3 text-[1.6rem] text-dark-gray hover:bg-brand hover:text-white transition" style="border-radius: 5%;">Add To Cart</a>
+         </div>
+
+         <div class="box bg-white text-center shadow outline outline-1 -outline-offset-4 p-8 transition-all duration-300 hover:-translate-y-1" data-product-card>
+           <img class="w-60 mx-auto my-4" src="image/product-11.jpg">
+           <h3 class="text-[2rem] text-dark-gray leading-[1.8]">Aubergine</h3>
+           <p class="text-[1.6rem] text-light-gray py-2">480৳</p>
+           <div class="stars text-brand py-2 text-[1.6rem]"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-half"></i></div>
+           <a href="#" class="btn inline-block border border-dark-gray mt-2 px-6 py-3 text-[1.6rem] text-dark-gray hover:bg-brand hover:text-white transition" style="border-radius: 5%;">Add To Cart</a>
+         </div>
+   </div>
+ </section>
+  <!-- Our products section  -->
+
+  
+    <!-- Our Categories section  -->
+   <section class="categories px-4 py-8 md:py-12" id="categories">
+     <h1 class="heading text-center py-8 text-[2.5rem] md:text-[3rem] text-dark-gray"><span class="bg-brand text-white inline-block px-12 py-2">Categories</span></h1>
+     <div class="box-container grid gap-8 p-10 grid-cols-1 sm:grid-cols-2 lg:grid-cols-4">
+       <div class="box bg-white text-center shadow outline outline-1 -outline-offset-4 py-12 transition-all duration-300 hover:-translate-y-1">
+         <img class="w-60 mx-auto my-4" src="image/cat-1.png">
+         <h3 class="text-[2rem] text-dark-gray leading-[1.8]">Vegetables</h3>
+         <p class="text-[1.7rem] text-light-gray leading-[1.8] py-4">Upto 30% Off</p>
+         <a href="#" class="btn inline-block border border-dark-gray mt-2 px-6 py-3 text-[1.6rem] text-dark-gray hover:bg-brand hover:text-white transition" style="border-radius: 5%;">Shop Now</a>
+       </div>
+
+       <div class="box bg-white text-center shadow outline outline-1 -outline-offset-4 py-12 transition-all duration-300 hover:-translate-y-1">
+         <img class="w-60 mx-auto my-4" src="image/cat-2.png">
+         <h3 class="text-[2rem] text-dark-gray leading-[1.8]">Fresh Fruits</h3>
+         <p class="text-[1.7rem] text-light-gray leading-[1.8] py-4">Upto 30% Off</p>
+         <a href="#" class="btn inline-block border border-dark-gray mt-2 px-6 py-3 text-[1.6rem] text-dark-gray hover:bg-brand hover:text-white transition" style="border-radius: 5%;">Shop Now</a>
+       </div>
+
+       <div class="box bg-white text-center shadow outline outline-1 -outline-offset-4 py-12 transition-all duration-300 hover:-translate-y-1">
+         <img class="w-60 mx-auto my-4" src="image/cat-3.png">
+         <h3 class="text-[2rem] text-dark-gray leading-[1.8]">Dairy Products</h3>
+         <p class="text-[1.7rem] text-light-gray leading-[1.8] py-4">Upto 30% Off</p>
+         <a href="#" class="btn inline-block border border-dark-gray mt-2 px-6 py-3 text-[1.6rem] text-dark-gray hover:bg-brand hover:text-white transition" style="border-radius: 5%;">Shop Now</a>
+       </div>
+
+       <div class="box bg-white text-center shadow outline outline-1 -outline-offset-4 py-12 transition-all duration-300 hover:-translate-y-1">
+         <img class="w-60 mx-auto my-4" src="image/cat-4.png">
+         <h3 class="text-[2rem] text-dark-gray leading-[1.8]">Fresh Meat</h3>
+         <p class="text-[1.7rem] text-light-gray leading-[1.8] py-4">Upto 30% Off</p>
+         <a href="#" class="btn inline-block border border-dark-gray mt-2 px-6 py-3 text-[1.6rem] text-dark-gray hover:bg-brand hover:text-white transition" style="border-radius: 5%;">Shop Now</a>
+       </div>
+      </div>
+    </section>
+    <!-- Our Categories section  -->
+
+    <!-- Our Review section  -->
+  <section class="review px-4 py-8 md:py-12" id="review">
+     <h1 class="heading text-center py-8 text-[2.5rem] md:text-[3rem] text-dark-gray"><span class="bg-brand text-white inline-block px-12 py-2">Reviews</span></h1>
+    <div class="swiper review-slider w-full p-6 md:p-10">
+       <div class="swiper-wrapper">
+
+            <div class="swiper-slide box bg-white text-center p-8 shadow outline outline-1 -outline-offset-4 transition-all duration-300 hover:-translate-y-1">
+             <img class="h-40 w-40 rounded-full mx-auto" src="image/rvw-4.png">
+             <p class="py-4 leading-[1.8] text-light-gray text-[1.5rem]">We are busy people having no time to shop. 
+                Groco solves our problem by delivering products 
+                at door step WHENEVER we want. Products are VERY 
+                VERY GOOD in quality. I could not get these quality
+                product for this price even in Town Hall. Thank you Groco</p>
+               <h3 class="text-[2rem] text-dark-gray pb-2">Sumam</h3>
+               <div class="stars text-yellow-400 text-[1.7rem]">
+                  <i class="fa fa-star"></i>
+                  <i class="fa fa-star"></i>
+                  <i class="fa fa-star"></i>
+                  <i class="fa fa-star"></i>
+                  <i class="fa fa-star"></i>
+                </div>
+             </div>
+
+            <div class="swiper-slide box bg-white text-center p-8 shadow outline outline-1 -outline-offset-4 transition-all duration-300 hover:-translate-y-1">
+             <img class="h-40 w-40 rounded-full mx-auto" src="image/rvw-2.png">
+             <p class="py-4 leading-[1.8] text-light-gray text-[1.5rem]">Decent prices, a good amount of products to choose from, efficient and friendly staff.
+                All items arrived in good condition and fresh, packed well. I love their service and discounts. 
+                I am super grateful, will be shopping here more.Very satisfied. Thanks  Groco ...</p>
+               <h3 class="text-[2rem] text-dark-gray pb-2">Sinthia</h3>
+               <div class="stars text-yellow-400 text-[1.7rem]">
+                  <i class="fa fa-star"></i>
+                  <i class="fa fa-star"></i>
+                  <i class="fa fa-star"></i>
+                  <i class="fa fa-star"></i>
+                  <i class="fa fa-star-half"></i>
+                </div>
+             </div>
+
+            <div class="swiper-slide box bg-white text-center p-8 shadow outline outline-1 -outline-offset-4 transition-all duration-300 hover:-translate-y-1">
+             <img class="h-40 w-40 rounded-full mx-auto" src="image/rvw-3.jpg">
+             <p class="py-4 leading-[1.8] text-light-gray text-[1.5rem]">Always offers great,quality,fresh variety choice of food are reasonably priced.The glass products were packaged 
+                very safely in bubble wrap and arrived intact. The glass products were packaged very safely in bubble wrap and arrived intact. Very pleased . Thanks To Groco....</p>
+               <h3 class="text-[2rem] text-dark-gray pb-2">Sanaf</h3>
+               <div class="stars text-yellow-400 text-[1.7rem]">
+                  <i class="fa fa-star"></i>
+                  <i class="fa fa-star"></i>
+                  <i class="fa fa-star"></i>
+                  <i class="fa fa-star"></i>
+                </div>
+             </div>
+
+            <div class="swiper-slide box bg-white text-center p-8 shadow outline outline-1 -outline-offset-4 transition-all duration-300 hover:-translate-y-1">
+             <img class="h-40 w-40 rounded-full mx-auto" src="image/rvw-1.jpeg">
+             <p class="py-4 leading-[1.8] text-light-gray text-[1.5rem]">Excellence in packaging is evident in every aspect. Despite concerns about maintaining the cold chain 
+                for dairy products like cheese, I was pleasantly surprised to find them well-insulated with two ice packs.
+                The prices offered  are incredibly competitive and budget-friendly.</p>
+               <h3 class="text-[2rem] text-dark-gray pb-2">Saifaa</h3>
+               <div class="stars text-yellow-400 text-[1.7rem]">
+                  <i class="fa fa-star"></i>
+                  <i class="fa fa-star"></i>
+                  <i class="fa fa-star"></i>
+                  <i class="fa fa-star"></i>
+                  <i class="fa fa-star-half"></i>
+                </div>
+             </div>
+        </div> 
+        </div>
+
+        
+    </section>
+    <!-- Our Review section  -->
+
+    <!-- Our Blogs section  -->
+   <section class="blogs px-4 py-8 md:py-12" id="blogs">
+     <h1 class="heading text-center py-8 text-[2.5rem] md:text-[3rem] text-dark-gray"><span class="bg-brand text-white inline-block px-12 py-2">Blogs</span></h1>
+     <div class="box-container grid gap-8 p-10 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
+       <div class="box overflow-hidden shadow bg-white transition-all duration-300 hover:-translate-y-1">
+          <img class="h-96 w-full object-cover" src="image/blog-1.jpg">
+         <div class="content p-8">
+           <div class="icons flex items-center justify-between pb-6 mb-4 border-b border-gray-300">
+             <a class="text-light-gray text-[1.5rem] hover:text-sky-400" href="#"><i class="fa fa-user text-brand pr-2"></i> By User</a>
+             <a class="text-light-gray text-[1.5rem] hover:text-sky-400" href="#"><i class="fa fa-calendar text-brand pr-2"></i> 2nd May, 2025</a>
+           </div>
+           <h3 class="text-[1.8rem] text-dark-gray leading-[1.8] py-2">Fresh & Organic Vegetables & Fruits</h3>
+           <p class="text-[1.2rem] text-light-gray leading-[1.8] py-2">Fresh fruits and vegetables are an integral part of everyone’s 
+             daily diet. From a six months old toddler to a person of 
+             advanced age, everyone has to include them in their diet.</p>
+             <a href="#" class="btn inline-block border border-dark-gray mt-2 px-6 py-3 text-[1.6rem] text-dark-gray hover:bg-brand hover:text-white transition" style="border-radius: 5%;">Read More</a>
+         </div>
+       </div>
+
+       <div class="box overflow-hidden shadow bg-white transition-all duration-300 hover:-translate-y-1">
+          <img class="h-96 w-full object-cover" src="image/blog-2.jpg">
+         <div class="content p-8">
+           <div class="icons flex items-center justify-between pb-6 mb-4 border-b border-gray-300">
+             <a class="text-light-gray text-[1.5rem] hover:text-sky-400" href="#"><i class="fa fa-user text-brand pr-2"></i> By User</a>
+             <a class="text-light-gray text-[1.5rem] hover:text-sky-400" href="#"><i class="fa fa-calendar text-brand pr-2"></i> 23th May, 2025</a>
+           </div>
+           <h3 class="text-[1.8rem] text-dark-gray leading-[1.8] py-2">Health Benefits Of Fresh Fruits And Vegetables</h3>
+           <p class="text-[1.2rem] text-light-gray leading-[1.8] py-2">No matter what region of Bangladesh you travel to, 
+             the regional dishes always highlight their local fruits
+              and vegetables. Because they contain various minerals, 
+              vitamins, amino acids, natural sugars, phytonutrients, 
+              and antioxidants that our body needs.</p>
+             <a href="#" class="btn inline-block border border-dark-gray mt-2 px-6 py-3 text-[1.6rem] text-dark-gray hover:bg-brand hover:text-white transition" style="border-radius: 5%;">Read More</a>
+         </div>
+       </div>
+
+       <div class="box overflow-hidden shadow bg-white transition-all duration-300 hover:-translate-y-1">
+          <img class="h-96 w-full object-cover" src="image/blog-3.jpg">
+         <div class="content p-8">
+           <div class="icons flex items-center justify-between pb-6 mb-4 border-b border-gray-300">
+             <a class="text-light-gray text-[1.5rem] hover:text-sky-400" href="#"><i class="fa fa-user text-brand pr-2"></i> By User</a>
+             <a class="text-light-gray text-[1.5rem] hover:text-sky-400" href="#"><i class="fa fa-calendar text-brand pr-2"></i> 12th June, 2025</a>
+           </div>
+           <h3 class="text-[1.8rem] text-dark-gray leading-[1.8] py-2">Farm-fresh vegetables for the healthiest life</h3>
+           <p class="text-[1.2rem] text-light-gray leading-[1.8] py-2">Fresh fruits and vegetables are the healthiest food
+              that can be consumed and hence the trend has turned 
+              towards gardening and growing own produce.</p>
+             <a href="#" class="btn inline-block border border-dark-gray mt-2 px-6 py-3 text-[1.6rem] text-dark-gray hover:bg-brand hover:text-white transition" style="border-radius: 5%;">Read More</a>
+         </div>
+       </div>
+      </div>
+    </section>
+    <!-- Our Blogs section  -->
+
+
+     <!-- Our Footer section  -->
+    <section class="footer bg-white px-4">
+     <div class="box-container grid gap-6 grid-cols-1 sm:grid-cols-2 lg:grid-cols-4">
+       <div class="box">
+         <h3 class="text-[2.5rem] text-dark-gray py-4">Groco <i class="fa fa-shopping-basket text-brand"></i></h3>
+         <p class="text-[1.5rem] text-dark-gray leading-[1.8] py-4">Feel Free To Follow Us On Our Social Media Pages. All The Links Are Given Below.</p>
+
+         <div class="share flex gap-2">
+           <a href="#" class="fa fa-facebook h-16 w-16 leading-[4rem] bg-gray-200 text-[2rem] text-dark-gray text-center ml-1 hover:bg-brand hover:text-white transition" style="border-radius: 50%;"></a>
+           <a href="#" class="fa fa-twitter h-16 w-16 leading-[4rem] bg-gray-200 text-[2rem] text-dark-gray text-center ml-1 hover:bg-brand hover:text-white transition" style="border-radius: 5%;"></a>
+           <a href="#" class="fa fa-instagram h-16 w-16 leading-[4rem] bg-gray-200 text-[2rem] text-dark-gray text-center ml-1 hover:bg-brand hover:text-white transition" style="border-radius: 5%;"></a>
+           <a href="#" class="fa fa-whatsapp h-16 w-16 leading-[4rem] bg-gray-200 text-[2rem] text-dark-gray text-center ml-1 hover:bg-brand hover:text-white transition rounded-full" style="border-radius: 5%;"></a>
+         </div>
+       </div>
+
+       <div class="box">
+         <h3 class="text-[2.5rem] text-dark-gray py-4">Contact Info</h3>
+         <a href="#" class="links block text-[1.5rem] text-light-gray py-4 transition-all"><i class="fa fa-phone text-brand pr-2 transition-all"></i> +880**********</a>
+         <a href="#" class="links block text-[1.5rem] text-light-gray py-4 transition-all"><i class="fa fa-phone text-brand pr-2 transition-all"></i> +880**********</a>
+         <a href="mailto:formyneed27@gmail.com" class="links block text-[1.5rem] text-light-gray py-4 transition-all"><i class="fa fa-envelope text-brand pr-2 transition-all"></i> formyneed27@gmail.com</a>
+         <a href="#" class="links block text-[1.5rem] text-light-gray py-4 transition-all"><i class="fa fa-map-marker text-brand pr-2 transition-all"></i> Dhaka, Bangladesh</a>
+       </div>
+
+       <div class="box">
+         <h3 class="text-[2.5rem] text-dark-gray py-4">Quick Links</h3>
+         <a href="#home" class="links block text-[1.5rem] text-light-gray py-4 transition-all"><i class="fa fa-arrow-right text-brand pr-2 transition-all"></i> Home</a>
+         <a href="#features" class="links block text-[1.5rem] text-light-gray py-4 transition-all"><i class="fa fa-arrow-right text-brand pr-2 transition-all"></i> Features</a>
+         <a href="#products" class="links block text-[1.5rem] text-light-gray py-4 transition-all"><i class="fa fa-arrow-right text-brand pr-2 transition-all"></i> Products</a>
+         <a href="#categories" class="links block text-[1.5rem] text-light-gray py-4 transition-all"><i class="fa fa-arrow-right text-brand pr-2 transition-all"></i> Categories</a>
+         <a href="#review" class="links block text-[1.5rem] text-light-gray py-4 transition-all"><i class="fa fa-arrow-right text-brand pr-2 transition-all"></i> Review</a>
+         <a href="#blogs" class="links block text-[1.5rem] text-light-gray py-4 transition-all"><i class="fa fa-arrow-right text-brand pr-2 transition-all"></i> Blogs</a>
+       </div>
+
+       <div class="box">
+         <h3 class="text-[2.5rem] text-dark-gray py-4">Newsletter</h3>
+         <p class="text-[1.5rem] text-dark-gray leading-[1.8] py-4">Register For Latest Updates</p>
+         <input type="email" placeholder="Your Email" class="email w-full my-3 bg-gray-200 p-4 text-[1.5rem] text-dark-gray" style="border-radius: 5%;">
+         <input type="submit" value="Register Now" class="btn inline-block border border-dark-gray mt-2 px-6 py-3 text-[1.6rem] text-dark-gray hover:bg-brand hover:text-white transition" style="border-radius: 5%;">
+         <img src="image/payment.png" class="payment-img mt-8 h-12">
+       </div>
+      </div>
+
+     <div class="credit text-center mt-8 p-4 pt-10 text-[2rem] text-dark-gray border-t border-gray-300">
+      <p class="text-center text-[1.5rem] text-gray-400">Copyright &copy; 2025 || All Rights Reserved </p>
+     </div>
+     </section>
+     <!-- Our Footer section  -->
+
+
+
+
+
+ 
+
+   <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    <script src="script.js"> </script>
+    
+    
+</body>
+</html>
+
+
+
+
